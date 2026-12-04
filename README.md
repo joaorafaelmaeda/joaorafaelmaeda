@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm João Rafael Maeda 👋
 
-<!--
-**joaorafaelmaeda/joaorafaelmaeda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student based in Campinas, Brazil, focused on building a solid foundation in software development.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Studying Computer Engineering.
+- Currently learning C#, .NET, Git and GitHub.
+- Planning to study SQL and relational databases.
+- Seeking my first software development internship in Campinas or the surrounding region.
+
+## Learning roadmap
+
+- C# fundamentals and object-oriented programming
+- Git and GitHub workflows
+- .NET application development
+- SQL and relational databases
+
+## Projects
+
+I'm building my portfolio through hands-on practice, focusing on original projects, clear documentation and code I can confidently explain.
+
+This profile will evolve as I develop new skills and complete projects.
